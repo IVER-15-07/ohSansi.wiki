@@ -1,0 +1,2 @@
+## Welcome to the ohSansi wiki!
+Este proyecto consiste en un sistema para gestionar las inscripciones a las Olimpiadas de estudiantes por medio de la Universidad Mayor de San Simon en areas STEAM Ciencia, Tecnología, Ingeniería y Matemáticas, dividida en un conjunto de areas definidas para cada version de esta olimpiada.
